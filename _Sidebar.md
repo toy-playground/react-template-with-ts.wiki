@@ -1,1 +1,1 @@
-- custom sidebar
+- [Home](https://github.com/toy-playground/react-cli-with-ts/wiki/Home)
