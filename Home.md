@@ -1,1 +1,5 @@
-Welcome to the react-cli-with-ts wiki!
+### Hi there 👋
+
+Welcome to React CLI !
+
+
