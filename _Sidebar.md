@@ -1,2 +1,3 @@
 - [Home](https://github.com/toy-playground/react-cli-with-ts/wiki)
 - [Webpack笔记](https://github.com/toy-playground/react-cli-with-ts/wiki/Webpack%E7%AC%94%E8%AE%B0)
+- [Update Log](https://github.com/toy-playground/react-cli-with-ts/wiki/Update-log)
