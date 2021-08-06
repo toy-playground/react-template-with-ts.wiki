@@ -1,4 +1,4 @@
 ### Hi there 👋
 
-Welcome to React Temolate !
+Welcome to React Template !
 
