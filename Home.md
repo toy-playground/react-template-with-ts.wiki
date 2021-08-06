@@ -1,5 +1,4 @@
 ### Hi there 👋
 
-Welcome to React CLI !
-
+Welcome to React Temolate !
 
